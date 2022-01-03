@@ -1,0 +1,8 @@
+La Universidad Técnica Particular de Loja, como líder de la Educación Superior, además de estar constantemente trabajando para mejorar la calidad de enseñanza – aprendizaje, también se enfoca a proporcionar áreas para la integración y comodidad de toda la comunidad utepelina; a raíz de ello se propone la automatización del servicio de Parqueo, tanto para docentes como estudiantes, para lo cual se  propone **“Parking System”** sistema encargado de gestionar la reserva de espacios de parqueo, diferenciados en dos zonas: 
+* “Cerca del Octógono” para estudiantes. 
+* “Área UGTI” para los docentes.
+
+Mismos que podrán acceder a las funcionalidades del sistema mediante el logeo con el usuario y contraseña de la UTPL, la reserva que genere cualquiera de los usuarios será de un mínimo de 3 horas y un máximo de 4 horas (promedio de duración de una clase), esto se hace con  el fin de mantener un orden acceso equitativo a los parqueaderos. El costo (no especificado, aún) por el parqueo para estudiantes se hará directamente a la cuenta de la UTPL o a su
+vez se recargará a su próxima matrícula; para el caso de los docentes el costo de parqueo se descontará de su sueldo mensual. 
+
+El sistema además permitirá que en caso de que un usuario tenga una reserva, dentro del rango de horas mínima y máxima, ésta podrá ser modificada (cambio de horario, únicamente) o bien ser eliminada (dentro de los primeros 30 min de haber hecho la reserva, caso contrario se aplicará un recargo). Y para aquellos usuarios que accedan al sistema estén fuera del tiempo de su reserva, se lanzará una alerta de que no puede realizar otra reserva el mismo día.
